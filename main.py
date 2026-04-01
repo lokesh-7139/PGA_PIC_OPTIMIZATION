@@ -7,6 +7,7 @@ from genetic_algo.mutation import mutate
 from utils.json_io import write_population, read_population, outputs_ready
 from utils.history_io import append_generation
 from utils.logger import log_generation, plot_from_history
+from utils.json_to_excel import convert_json_to_excel
 
 
 def genetic_algorithm():
@@ -16,6 +17,7 @@ def genetic_algorithm():
     if data is None:
         population = create_population(POPULATION_SIZE)
         write_population(0, population)
+        convert_json_to_excel()
         print("Gen 0 created. Run Simulation (UNIPIC) and update JSON.")
         return
 
@@ -61,6 +63,7 @@ def genetic_algorithm():
         i += 2
 
     write_population(gen + 1, next_population)
+    convert_json_to_excel()
 
     print(f"Gen {gen+1} created. Run Simulation (UNIPIC) and update JSON.")
     
