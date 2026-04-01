@@ -1,4 +1,4 @@
-# 🔴 Replace this with actual UNIPIC integration
+# Currently we dont need to use simulation folder since we do simulation manually.
 
 def run_unipic(individual):
     V, I, L = individual

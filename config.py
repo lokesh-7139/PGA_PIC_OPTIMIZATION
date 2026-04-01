@@ -1,4 +1,4 @@
-POPULATION_SIZE = 20
+POPULATION_SIZE = 10
 GENERATIONS = 20
 
 TOURNAMENT_SIZE = 2 # or 3 , 3 for faster convergence.
@@ -11,7 +11,12 @@ MUTATION_PROB = 0.15
 ALPHA = 0.4
 
 PARAM_RANGES = [
-    (5, 15),   
-    (1, 10),   
-    (1, 5)     
+    (12.5, 30),   # AC_distance
+    (55, 65),     # R_b
+    (0.56, 0.70), # R_1   
+    (65, 79),     # R_drift
+    (87, 93),     # R_cavity
+    (30, 37),     # L_cavity
+    (70, 80),     # L_drift
+    (34, 42)      # d
 ]
